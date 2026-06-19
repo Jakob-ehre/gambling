@@ -1,0 +1,5 @@
+package at.htlw.model;
+
+public class MyModel {
+
+}

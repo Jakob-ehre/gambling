@@ -8,7 +8,7 @@ public class FileHandling {
     public String readSentences() throws IOException {
         StringBuilder sb = new StringBuilder();
         String s;
-        try (BufferedReader br = new BufferedReader(new FileReader("/at/htlw/model/Sentences.txt"))) {
+        try (BufferedReader br = new BufferedReader(new FileReader("src/at/htlw/model/Sentences.txt"))) {
             while ((s = br.readLine()) != null) {
                 sb.append(s).append(",");
             }

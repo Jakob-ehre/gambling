@@ -2,7 +2,6 @@ package at.htlw.viewCtrl;
 
 import at.htlw.model.MyModel;
 import javafx.fxml.Initializable;
-
 import java.net.URL;
 import java.util.ResourceBundle;
 
